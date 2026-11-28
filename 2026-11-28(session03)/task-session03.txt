@@ -1,0 +1,32 @@
+Task 02 : Create a Student Registration Form
+===================================================
+
+1. Form requirements
+	Students must create a form containing:
+	Field			HTML Element
+	Full Name		Text input
+	Email Address		Email input
+	Phone Number		Tel input
+	Password		Password input
+	Date of Birth		Date input
+	Gender			Radio buttons
+	Skills / Interests	Checkboxes
+	Department		Select / Dropdown
+	Address			Textarea
+	Profile 		Picture	File input
+	Submit			Submit button
+	Reset			Reset button
+
+2. Instructions for students
+	1. Create a file named index.html.
+	2. Use proper HTML document structure.
+	3. Use the <form> element.
+	4. Add appropriate labels for every input.
+	5. Use different input types.
+	6. Use radio buttons and checkboxes correctly.
+	7. Add Submit and Reset buttons.
+	Bonus challenge: Add required, placeholder, minlength and maxlength attributes.
+
+2. Submission
+	File: [name].html (via messenger group)
+	Deadline: 29-11-2026 within 8.30PM
