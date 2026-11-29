@@ -1,0 +1,13 @@
+Task 04 : Lucide, Fontawesome, Heroicons installation
+===================================================
+
+1. Instructions for students
+	1. Create a file named [name].html.
+	2. Use proper HTML document structure.
+	3. Install all library in html.
+	4. Display minimum 10 icons with label of each icon library.
+	5. Also add some buttons with icon.
+	
+2. Submission
+	File: [name].html (via messenger group)
+	Deadline: 30-11-2026 within 8.30PM

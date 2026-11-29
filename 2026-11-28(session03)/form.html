@@ -4,20 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <!-- CSS import/load/enqueue -->
   </head>
   <body>
-    <form action="">
+    <form>
       <!-- text, email, password, checkbox, radio, file, submit -->
-      <label for="name">Name</label> <br />
+      <label for="name"> Name</label>
+      <br />
       <input type="text" name="name" id="name" />
       <br />
       <br />
-      <label for="email">Email</label> <br />
+      <label for="email"> Email</label> <br />
       <input type="email" id="email" name="email" />
       <br />
       <br />
       <label for="password">Password</label> <br />
       <input type="password" id="password" name="password" />
+      <br />
+      <br />
+      <label for="">Department</label> <br />
+      <select>
+        <option value="EEE">EEE</option>
+        <option value="CSE">CSE</option>
+        <option value="LAW">LAW</option>
+      </select>
       <br />
       <br />
       <label>Skills</label> <br />
@@ -38,8 +48,28 @@
       <br />
       <input type="submit" value="SEND" />
     </form>
+
+    <!-- Scalable vector graphic -->
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="yellow"
+      stroke="cyan"
+      stroke-width="1"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="lucide lucide-house preview-icon"
+    >
+      <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+      <path
+        d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+      />
+    </svg>
   </body>
 </html>
+
 <!-- http://127.0.0.1:5500/form.html
 ?name=sfsdfsd&email=&password=sfsdfsdfsdfsdfsdf&gender=Male&photo=student-id.jpg
 query parameter -->
