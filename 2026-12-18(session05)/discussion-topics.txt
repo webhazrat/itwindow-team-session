@@ -1,0 +1,19 @@
+Q&A 
+============================
+head vs header
+div vs span
+void or empty element
+GET and POST in form element
+query parameters
+radio and checkbox
+select - multiple/single
+attributes
+alt attribute in image tag
+
+
+Learning
+============================
+Block, inline-block and inline tag
+css as attribute values - inline / internal / external (another file)
+css 
+css - minified, unminified
