@@ -1,0 +1,15 @@
+Q&A parts
+==================================================
+1. which attribute is using to get values from a form inputs
+get->validate->store
+2. which attributes are using to validate form inputs
+email 
+required
+min
+max
+
+We will learn
+==================================================
+1. Types of CSS - inline, internal, external
+2. CSS priority (Cascade, Specificity & Inheritance)
+3. CSS Syntax and Comments
