@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.btn {
+  border-radius: 6px;
+  font-size: 14px;
+  display: flex;
+  gap: 4px;
+  padding: 10px 15px;
+}
+.btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.flex {
+  display: flex;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  background-color: #dddddd;
+}
+
+.md-rounded-fill {
+  background-color: #0099ff;
+  border: 0;
+  color: white;
+}
+.md-rounded-fill svg {
+  stroke: white;
+}
+
+.md-rounded-stroke {
+  border: 2px solid #0099ff;
+  background-color: transparent;
+  color: #0099ff;
+}
+.md-rounded-stroke svg {
+  stroke: #0099ff;
+}
+
+.btn-group {
+  display: flex;
+}
+.full-rounded {
+  height: 40px;
+  width: 40px;
+  border: 2px solid #0099ff;
+  background-color: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+}
+.btn-group .full-rounded:first-child {
+  border-radius: 6px 0 0 6px;
+  border-right: 0;
+}
+
+.btn-group .full-rounded:last-child {
+  border-radius: 0 6px 6px 0;
+  border-left: 0;
+}
+
+@media (max-width: 500px) {
+  .flex {
+    flex-direction: column;
+    gap: 50px;
+  }
+  body {
+    background-color: #dddddd;
+  }
+}
